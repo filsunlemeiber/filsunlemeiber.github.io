@@ -1,0 +1,956 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象3秒回家不迷路_老人与儿童回家路线指引_防走失安全攻略</title>
+<meta name="description" content="大象3秒回家不迷路，面向独居老人与儿童的家庭安全路线指引方案，涵盖走失预防、记忆训练、路线标记与应急联络，帮助家人快速识别回家路。">
+<meta name="keywords" content="大象3秒回家不迷路,防走失,老人回家路线,儿童安全指引,家庭防走失方案">
+<meta name="author" content="大象3秒回家不迷路">
+<meta property="og:title" content="大象3秒回家不迷路_老人与儿童回家路线指引_防走失安全攻略">
+<meta property="og:description" content="用三秒识别的回家路，让走失风险降到最低。家庭防走失路线指引与记忆训练方案。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f6b;
+  --brand-2:#2fa39a;
+  --brand-deep:#134a48;
+  --accent:#e8843c;
+  --accent-2:#f6b26b;
+  --ink:#16242a;
+  --ink-2:#3c5459;
+  --muted:#6d8489;
+  --bg:#f4f8f8;
+  --bg-2:#e6f1f0;
+  --card:#ffffff;
+  --line:#d3e2e0;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,74,72,.10);
+  --font:"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;font-family:var(--font);color:var(--ink);background:var(--bg);
+  line-height:1.85;font-size:1rem;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(244,248,248,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.02em}
+.logo-mark{
+  width:36px;height:36px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:1.05rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));box-shadow:0 6px 14px rgba(31,111,107,.35);
+}
+.logo span{white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{
+  padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover{background:var(--bg-2);color:var(--brand-deep);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.search-box{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.25rem .3rem .25rem .8rem}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;width:9rem;color:var(--ink);outline:none}
+.search-box button{
+  border:0;border-radius:999px;padding:.32rem .8rem;font:inherit;font-size:.85rem;font-weight:700;
+  background:var(--brand);color:#fff;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .85rem;font:inherit;font-size:.88rem;
+  font-weight:700;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--brand-deep)}
+.search-hint{display:none;font-size:.85rem;color:var(--muted);padding:.5rem 0 0}
+.search-hint.show{display:block}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:linear-gradient(120deg,#134a48 0%,#1f6f6b 52%,#2fa39a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(246,178,107,.32),transparent 46%),
+             radial-gradient(circle at 12% 88%,rgba(255,255,255,.14),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;padding:3.4rem 0 3.8rem}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.32);padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.35;margin:.9rem 0 .8rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:1.02rem;color:rgba(255,255,255,.92);max-width:52ch;margin:0 0 1.4rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:800;font-size:.95rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#2a1607;box-shadow:0 8px 20px rgba(232,132,60,.38)}
+.btn-primary:hover{background:#f3944f;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;flex-wrap:wrap;padding-top:.6rem;border-top:1px solid rgba(255,255,255,.24)}
+.hero-stats div b{display:block;font-size:1.5rem;color:var(--accent-2);line-height:1.3}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.85)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:0 24px 50px rgba(0,0,0,.28);border:5px solid rgba(255,255,255,.16)}
+.hero-tag{
+  position:absolute;left:-1rem;bottom:1.4rem;background:#fff;color:var(--brand-deep);border-radius:14px;
+  padding:.7rem 1rem;font-size:.85rem;font-weight:700;box-shadow:var(--shadow);max-width:15rem;line-height:1.6;
+}
+.hero-tag b{display:block;color:var(--accent);font-size:.78rem;letter-spacing:.08em}
+
+/* Section common */
+section{padding:3.4rem 0}
+.section-head{max-width:62ch;margin-bottom:1.8rem}
+.eyebrow{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 .4rem}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.4;margin:0 0 .6rem;color:var(--brand-deep)}
+.section-head p{margin:0;color:var(--ink-2)}
+.alt{background:var(--bg-2)}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  box-shadow:0 4px 14px rgba(19,74,72,.05);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card h3{margin:.5rem 0 .5rem;font-size:1.1rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;
+  background:var(--bg-2);color:var(--brand);
+}
+.card-meta{margin-top:.9rem;font-size:.82rem;color:var(--muted);display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+
+/* Steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;counter-reset:step}
+.step{
+  background:#fff;border-radius:var(--radius);padding:1.3rem;border:1px solid var(--line);position:relative;overflow:hidden;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;right:.6rem;top:.2rem;font-size:2.6rem;font-weight:800;color:rgba(31,111,107,.10);
+}
+.step h3{margin:0 0 .4rem;font-size:1.02rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* Split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split ul{padding-left:1.1rem;margin:1rem 0 0;color:var(--ink-2)}
+.split li{margin-bottom:.55rem}
+
+/* Timeline */
+.timeline{position:relative;padding-left:1.6rem;margin-top:.5rem}
+.timeline::before{content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:3px;background:linear-gradient(var(--brand-2),var(--bg-2));border-radius:3px}
+.tl-item{position:relative;margin-bottom:1.5rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.35rem;top:.55rem;width:13px;height:13px;border-radius:50%;
+  background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px rgba(232,132,60,.28);
+}
+.tl-item time{display:block;font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.04em}
+.tl-item h3{margin:.15rem 0 .3rem;font-size:1.02rem;color:var(--brand-deep)}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* Gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.shot{position:relative;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff}
+.shot img{aspect-ratio:4/3;object-fit:cover;transition:transform .45s}
+.shot:hover img{transform:scale(1.06)}
+.shot figcaption{
+  position:absolute;inset:auto 0 0 0;padding:1.6rem .9rem .8rem;color:#fff;font-size:.88rem;font-weight:600;
+  background:linear-gradient(transparent,rgba(10,40,38,.88));
+}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.15rem .2rem;transition:border-color .2s}
+.faq details[open]{border-color:var(--brand-2);box-shadow:0 6px 18px rgba(19,74,72,.07)}
+.faq summary{
+  cursor:pointer;padding:.85rem 1rem;font-weight:700;color:var(--brand-deep);list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.98rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq .answer{padding:0 1rem 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* Interaction bar */
+.interact-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem}
+.pill-btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.5rem 1rem;font:inherit;font-size:.9rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:all .2s;
+}
+.pill-btn:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-1px)}
+.pill-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.pill-btn.saved{background:var(--accent);border-color:var(--accent);color:#2a1607}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:.88rem;
+  font-weight:700;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.post:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.post img{aspect-ratio:16/9;object-fit:cover}
+.post-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;flex:1}
+.post-body h3{margin:.2rem 0 .5rem;font-size:1.05rem;line-height:1.5;color:var(--brand-deep)}
+.post-body p{margin:0 0 .8rem;color:var(--ink-2);font-size:.92rem;flex:1}
+.post-tag{font-size:.76rem;font-weight:800;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
+.post-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--muted)}
+
+/* Comment */
+.comment-list{margin-top:1rem;display:grid;gap:.7rem}
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;font-size:.92rem}
+.comment strong{color:var(--brand-deep)}
+.comment time{font-size:.78rem;color:var(--muted);margin-left:.4rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(120deg,#134a48,#1f6f6b);color:#fff;border-radius:20px;padding:2.2rem;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;box-shadow:var(--shadow);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.8rem)}
+.cta-band p{margin:0;color:rgba(255,255,255,.9)}
+
+/* Footer */
+.site-footer{background:#0e332f;color:#cbe3df;padding:2.8rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9cbc6}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#cbe3df}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fb4b0}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);background:#134a48;color:#fff;
+  padding:.75rem 1.3rem;border-radius:12px;font-size:.9rem;font-weight:600;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,35,33,.55);display:none;place-items:center;padding:1.2rem;z-index:210;
+}
+.modal-mask.open{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal h3{margin:0 0 .6rem;color:var(--brand-deep)}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal input,.modal textarea{
+  width:100%;font:inherit;padding:.65rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.7rem;
+}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal .btn-primary{padding:.55rem 1.2rem}
+.modal .btn-ghost2{border:1px solid var(--line);color:var(--ink-2);background:#fff;padding:.55rem 1.2rem;border-radius:999px;font-weight:700;cursor:pointer}
+
+/* To top */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(31,111,107,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .hero-figure{order:-1}
+  .hero-tag{left:.8rem}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta-band{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-bar{flex-wrap:wrap}
+  .menu-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1rem;
+  }
+  .nav-links.open{max-height:420px;padding:.6rem 1rem 1rem}
+  .nav-links li{border-bottom:1px solid var(--line)}
+  .nav-links a{display:block;border-radius:8px;padding:.7rem .6rem}
+  .search-box input{width:7rem}
+  .hero-stats{gap:1.2rem}
+  .hero-tag{position:static;margin-top:.9rem;max-width:none}
+  .site-header{position:relative}
+}
+@media (max-width:480px){
+  .search-box{display:none}
+  .hero h1{font-size:1.7rem}
+  .footer-grid{grid-template-columns:1fr}
+  .card{padding:1.15rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="大象3秒回家不迷路 首页">
+      <span class="logo-mark" aria-hidden="true">象</span>
+      <span>大象3秒回家不迷路</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#what" class="active">认识方案</a></li>
+        <li><a href="#steps">三秒法则</a></li>
+        <li><a href="#scene">应用场景</a></li>
+        <li><a href="#news">安全资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="siteSearch" placeholder="搜索回家路线知识" aria-label="站内搜索">
+        <button id="searchBtn" type="button">搜索</button>
+      </div>
+      <button class="icon-btn" id="shareBtn" type="button">分享</button>
+    </div>
+  </div>
+  <div class="wrap search-hint" id="searchHint" role="status" aria-live="polite"></div>
+</header>
+
+<main id="main">
+  <article class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge">家庭防走失 · 路线记忆体系</span>
+        <h1>大象3秒回家不迷路<br><em>让每一次出门都有清晰归途</em></h1>
+        <p class="lead">面对认知能力下降的老人和好奇心旺盛的孩子，回家这件事值得被认真设计。大象3秒回家不迷路把路线识别、记忆锚点与应急联络整合成一套可在三秒内读取的家庭安全指引，让熟悉的路永远看得见、认得清、找得到。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#steps">了解三秒法则</a>
+          <a class="btn btn-ghost" href="#scene">查看应用场景</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3 秒</b><span>完成一次路线判断</span></div>
+          <div><b>6 大</b><span>记忆锚点类型</span></div>
+          <div><b>24 小时</b><span>应急联络响应</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?auto=format&fit=crop&w=900&q=70" alt="大象3秒回家不迷路品牌配图：成年大象带领幼象沿固定廊道行进，象征家庭回家路线指引" loading="eager" width="900" height="600">
+        <figcaption class="hero-tag">
+          <b>核心主张</b>
+          把回家路线做成一眼可辨的视觉语言，三秒内完成识别。
+        </figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <section id="what">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">What we do</p>
+        <h2>什么是大象3秒回家不迷路</h2>
+        <p>它不是一个单纯的定位设备，而是一套围绕“识别—记忆—联络”建立的回家路线指引方法。我们把熟悉街区的特征提炼成可复用的视觉标记，帮助老人与儿童在最短时间内确认方向，也帮助家人快速掌握其行动轨迹。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">👀</div>
+          <h3>三秒视觉识别</h3>
+          <p>用颜色、图形与地标组合形成高对比的识别点，让对象在扫视三秒内就能判断“这条路对不对”。大象3秒回家不迷路强调信息层级，避免元素过多造成干扰。</p>
+          <div class="card-meta"><span>适用：社区街道</span><span>·</span><span>视觉标记</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧠</div>
+          <h3>记忆锚点训练</h3>
+          <p>将回家路线拆解为五到六个记忆点，配合重复行走与口头复述，把抽象方位转化为具体画面。日常十分钟的复述练习，能显著提升路线记忆的稳定度。</p>
+          <div class="card-meta"><span>适用：家庭练习</span><span>·</span><span>记忆巩固</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📞</div>
+          <h3>应急联络闭环</h3>
+          <p>出行前确认联络卡信息完整，衣物内侧与随身包各放置一份。遇到需要帮助的时刻，陌生人可直接依据卡片上的联系说明完成一次有效沟通。</p>
+          <div class="card-meta"><span>适用：外出场景</span><span>·</span><span>快速联络</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🗺️</div>
+          <h3>路线地图共创</h3>
+          <p>家人与孩子一起手绘回家路线，把商店、树、门牌、公交站逐一标注。共创过程本身就是信息输入，比单纯给孩子一张地图更容易被记住。</p>
+          <div class="card-meta"><span>适用：亲子协作</span><span>·</span><span>手绘地图</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🧭</div>
+          <h3>方向感日常维护</h3>
+          <p>方向感会随环境变化而减弱。换季、修路、招牌更替后，及时复核路线上的记忆点，避免旧锚点失效带来的判断失误。</p>
+          <div class="card-meta"><span>适用：季度复核</span><span>·</span><span>环境更新</span></div>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🤝</div>
+          <h3>邻里协同网络</h3>
+          <p>与门口商店、保安亭、邻居建立简单约定，形成一张温和的看护网络。协同不等于干涉，核心是让关键位置有人认得、愿意多看一眼。</p>
+          <div class="card-meta"><span>适用：社区共建</span><span>·</span><span>邻里互助</span></div>
+        </article>
+      </div>
+      <div class="interact-bar">
+        <button class="pill-btn" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+        <button class="pill-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+        <button class="pill-btn" id="copyBtn" type="button">🔗 复制链接</button>
+        <button class="pill-btn" id="reportBtn" type="button">⚠ 内容反馈</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Three-second method</p>
+        <h2>三秒法则：把回家路线压缩成三个动作</h2>
+        <p>大象3秒回家不迷路的核心并不复杂。真正的难点是坚持：把每个动作固化到日常，让判断变成条件反射，而不是临场思考。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>第一秒：看颜色</h3>
+          <p>找到属于自己路线的专属颜色标记。颜色是最快被大脑识别的信息，出门前约定好“回家色”，沿途保持一致。</p>
+        </div>
+        <div class="step">
+          <h3>第二秒：认地标</h3>
+          <p>在颜色一致的方向上寻找一个固定地标，如转角的水果店或门口的石狮子。地标要少而稳，避免频繁更换。</p>
+        </div>
+        <div class="step">
+          <h3>第三秒：说出口</h3>
+          <p>把接下来要走的方向用一句话说出来。“往前走，看到红绿灯左拐。”口头复述能强化记忆，也让旁人更容易提供帮助。</p>
+        </div>
+      </div>
+      <div class="split" style="margin-top:2.4rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=900&q=70" alt="家庭共同绘制大象3秒回家不迷路的回家路线图，标注沿途地标与颜色标记" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-deep);font-size:1.25rem;margin-top:0">为什么是三秒，而不是三分钟</h3>
+          <p style="color:var(--ink-2)">走失往往发生在瞬间的犹豫之后。当路线判断需要长时间思考，焦虑就会放大，判断质量随之下降。把决策压缩到三秒，等于把犹豫的窗口关闭。这也是大象3秒回家不迷路反复强调“信息越少越好、层级越清越好”的原因。</p>
+          <ul>
+            <li><strong>降低认知负荷：</strong>减少同时需要处理的信息数量。</li>
+            <li><strong>提高一致性：</strong>每次判断都指向同一个结果。</li>
+            <li><strong>便于他人协助：</strong>旁人也能在几秒内理解方向意图。</li>
+            <li><strong>可持续练习：</strong>每天都可以用三秒完成一次巩固。</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Scenarios</p>
+        <h2>六大应用场景：让指引落在具体的日常里</h2>
+        <p>从清晨买菜到傍晚放学，回家路线贯穿每一个家庭的时间线。Different场景需要不同强度的方案，下面这些做法可以直接借鉴。</p>
+      </div>
+      <div class="gallery">
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70" alt="独居老人清晨沿熟悉街巷回家，门牌与树木构成稳定记忆锚点" loading="lazy" width="700" height="525">
+          <figcaption>独居长者日常出门：低强度、可重复的路线安排。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70" alt="孩子放学后在街角辨认回家方向，书包上挂有联络卡" loading="lazy" width="700" height="525">
+          <figcaption>放学路上：强调口述复述与安全停靠点。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=700&q=70" alt="社区公园步道，大象3秒回家不迷路建议在岔路口设置清晰颜色提示" loading="lazy" width="700" height="525">
+          <figcaption>社区绿地：岔路多，颜色提示要放在视线高度。</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="https://images.unsplash.com/photo-1516214104703-d870798883c5?auto=format&fit=crop&w=700&q=70" alt="雨天的街道与撑伞行人，提醒在视线受阻时提前确认回家路线" loading="lazy" width="700" height="525">
+          <figcaption>恶劣天气：提前缩短路线，避开复杂路口。</figcaption>
+        </figure>
+      </div>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>菜市场与商圈</h3>
+          <p>人流密集处的识别点容易被遮挡，建议以出入口编号和固定摊位作为锚点，并在出门前明确回程方向。大象3秒回家不迷路提醒，高峰时段尽量安排陪行。</p>
+        </article>
+        <article class="card">
+          <h3>医院与地铁站</h3>
+          <p>层数多、标识密集，最容易产生方向混淆。离开前把出发层、出口编号与标志物写在卡片上，并让孩子或长者复述一遍再出发。</p>
+        </article>
+        <article class="card">
+          <h3>老旧小区与长走廊</h3>
+          <p>相似楼栋是走失的高发原因。用不同颜色区分单元门，在门口加一张醒目的路线卡，能有效降低“走错楼栋”的概率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="practice">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Practice plan</p>
+        <h2>四周训练计划：把三秒法则练成习惯</h2>
+        <p>路线记忆需要重复，但重复不等于枯燥。每周聚焦一个维度，家庭一起完成，效果比单人练习更稳定。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>第一周</time>
+          <h3>建立专属颜色</h3>
+          <p>选择一种与周围环境区分度高的颜色作为回家色，在路线图上标出，并在门口、随身物品上形成呼应。让孩子说出颜色含义，确认理解到位。</p>
+        </div>
+        <div class="tl-item">
+          <time>第二周</time>
+          <h3>固定地标清单</h3>
+          <p>沿路线筛出三到五个稳定地标，拍照打印贴在玄关。出门前看一遍，回家后回顾一遍。大象3秒回家不迷路建议地标数量宁少勿多。</p>
+        </div>
+        <div class="tl-item">
+          <time>第三周</time>
+          <h3>口述与演练</h3>
+          <p>由家人扮演“陌生人”提出询问，练习完整表达回家方向与联络方式。演练中出现的卡顿，正是需要补强的记忆点。</p>
+        </div>
+        <div class="tl-item">
+          <time>第四周</time>
+          <h3>应急情景复盘</h3>
+          <p>模拟错过公交、天气突变、临时改道等情况，检验路线方案的弹性。复盘时记录需要调整的细节，形成下一次的改进清单。</p>
+        </div>
+      </div>
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>把回家这件事，交给更清晰的方法</h2>
+          <p>大象3秒回家不迷路提供家庭路线指引建议与训练素材，帮助每一户人家把熟悉的路走得更安心。</p>
+        </div>
+        <a class="btn btn-primary" href="#contact">获取家庭方案</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Articles</p>
+        <h2>安全资讯与路线知识</h2>
+        <p>围绕老人照护、儿童安全与路线记忆，我们持续整理可操作的经验与观察，供家庭参考与讨论。</p>
+      </div>
+      <div class="filter-bar" role="tablist" aria-label="资讯分类筛选">
+        <button class="chip active" data-filter="all" type="button" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="老人" type="button" role="tab" aria-selected="false">老人照护</button>
+        <button class="chip" data-filter="儿童" type="button" role="tab" aria-selected="false">儿童安全</button>
+        <button class="chip" data-filter="社区" type="button" role="tab" aria-selected="false">社区共建</button>
+      </div>
+      <div class="blog-grid" id="blogGrid">
+        <article class="post" data-cat="老人">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=70" alt="林荫街道旁的路标，为认知能力下降的长者提供回家路线提示" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">老人照护</span>
+            <h3>当长者开始忘记路：先做减法，再做标记</h3>
+            <p>很多家庭在发现老人走失风险后，第一反应是增加更多提醒和信息，结果适得其反。真正有效的做法是先减少路线分支，再设置少量高对比的记忆锚点。</p>
+            <div class="post-foot"><span>2026年11月18日</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="post" data-cat="儿童">
+          <img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=700&q=70" alt="孩子沿熟悉的小路回家，路边树木成为记忆中的方向标志" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">儿童安全</span>
+            <h3>让孩子学会说出回家路，比给地图更重要</h3>
+            <p>地图是给眼睛看的，语言是给大脑记的。让孩子用自己的话描述从校门到家的路线，是培养方向感最经济也最有效的方式之一。</p>
+            <div class="post-foot"><span>2026年11月6日</span><span>阅读约 5 分钟</span></div>
+          </div>
+        </article>
+        <article class="post" data-cat="社区">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=700&q=70" alt="社区街道与沿街商铺，构成大象3秒回家不迷路提倡的邻里协同位置" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">社区共建</span>
+            <h3>把门口的便利店变成路线上的“安全岛”</h3>
+            <p>一句简单的约定、一张贴在收银台旁的联络卡，就能让沿街商铺成为回家路线上的协助点。社区网络不需要宏大，只需要可执行。</p>
+            <div class="post-foot"><span>2026年10月27日</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="post" data-cat="老人">
+          <img src="https://images.unsplash.com/photo-1500673922987-e212871fec22?auto=format&fit=crop&w=700&q=70" alt="傍晚时分安静的街道，提醒家庭在光线变暗前完成回家路线复核" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">老人照护</span>
+            <h3>换季复核：别让旧地标悄悄失效</h3>
+            <p>店铺更替、道路施工、树木修剪都会让原有记忆点消失。每季度沿回家路线走一遍，确认锚点是否仍然有效，是成本极低的预防措施。</p>
+            <div class="post-foot"><span>2026年10月12日</span><span>阅读约 3 分钟</span></div>
+          </div>
+        </article>
+        <article class="post" data-cat="儿童">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=70" alt="清晨薄雾中的路口，儿童回家路线需要明亮的辨识要素" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">儿童安全</span>
+            <h3>放学高峰的三秒判断训练</h3>
+            <p>放学时段人流车流交叠，判断窗口更短。用游戏化的方式练习“看颜色、认地标、说出口”，能在真实场景里形成稳定反应。</p>
+            <div class="post-foot"><span>2026年9月29日</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+        <article class="post" data-cat="社区">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=700&q=70" alt="社区绿意盎然的步道，适合作为家庭路线指引的练习场地" loading="lazy" width="700" height="394">
+          <div class="post-body">
+            <span class="post-tag">社区共建</span>
+            <h3>邻里看护网络的三个温和约定</h3>
+            <p>不打扰、不越界、可联络。三个约定足以让社区里的关键位置形成默契，让需要帮助的人更容易被看见，也让家庭更安心。</p>
+            <div class="post-foot"><span>2026年9月15日</span><span>阅读约 4 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <p id="noResult" style="display:none;color:var(--muted);font-size:.95rem">没有找到匹配的资讯，试试其他分类。</p>
+
+      <div class="interact-bar">
+        <button class="pill-btn" id="toggleComment" type="button" aria-expanded="false">💬 展开读者留言</button>
+        <button class="pill-btn" id="articleInfo" type="button">✍ 投稿与作者信息</button>
+      </div>
+      <div class="comment-list" id="commentList" hidden>
+        <div class="comment"><strong>林女士</strong><time>2026-11-22</time><br>按三秒法则陪父亲走了一周，他现在能自己说出“红颜色、水果店、左转”，比我反复嘱咐有用得多。</div>
+        <div class="comment"><strong>周先生</strong><time>2026-11-19</time><br>把手绘地图贴在玄关这个做法很实用，孩子每天出门前都会看一眼，回家还会主动核对。</div>
+        <div class="comment"><strong>社区工作者小许</strong><time>2026-11-10</time><br>我们准备沿街做一轮颜色提示试验，这篇文章里的层级原则给了我们很多启发。</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2>常见问题解答</h2>
+        <p>关于大象3秒回家不迷路，家庭最常提出的疑问集中在这里。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>三秒法则真的适用于所有长者吗？</summary>
+          <div class="answer">对于认知功能较好、能够保持基本外出能力的长者，效果最为直接。若已经出现明显定向障碍，建议以陪行与定位辅助为主，三秒法则作为补充，而不是全部依靠。</div>
+        </details>
+        <details>
+          <summary>孩子多大开始适合练习回家路线？</summary>
+          <div class="answer">一般从能独立复述简单路线、并理解“遇到困难向店员或保安求助”开始，通常在大班到小学低年级之间。低龄阶段以亲子共同行走和口述为主，不鼓励单独出行。</div>
+        </details>
+        <details>
+          <summary>颜色标记会不会打扰邻里或影响环境？</summary>
+          <div class="answer">家庭自家的标记应避免涂抹公共设施。优先在门口、随身物品、手绘地图和衣物内侧做区分，公共区域以张贴可移除提示为限，并尊重物业规定。</div>
+        </details>
+        <details>
+          <summary>回家路线需要多久复核一次？</summary>
+          <div class="answer">一般情况下每季度一次，遇到店铺更替、道路施工、季节光线变化时应及时复核。复核内容不复杂，走一遍、确认地标是否还在、是否还能在三秒内辨认即可。</div>
+        </details>
+        <details>
+          <summary>如果外出时真的迷路了，第一步做什么？</summary>
+          <div class="answer">停下来，不必继续随意走动。优先寻找明亮、有人、可通行的位置，如便利店、保安亭、公交站台，出示联络卡或说明家庭联络方式。提前演练这一步，比任何设备都更可靠。</div>
+        </details>
+        <details>
+          <summary>这套方法与现有定位设备冲突吗？</summary>
+          <div class="answer">不冲突，二者互补。定位设备解决“人在哪里”，路线记忆解决“怎么自己回去”。当设备没电或信号不佳时，稳定的路线识别能力仍然可以发挥作用。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Contact</p>
+        <h2>与我们保持联系</h2>
+        <p>无论您是想获取家庭路线指引建议，还是希望与社区一起推进防走失共建，都欢迎留下信息。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>家庭咨询</h3>
+          <p>针对家中长者或儿童的具体情况，提供路线拆分与训练节奏建议，帮助家庭快速落地大象3秒回家不迷路的方法。</p>
+          <div class="card-meta"><span>回复时间：工作日 24 小时内</span></div>
+        </article>
+        <article class="card">
+          <h3>社区合作</h3>
+          <p>面向社区、物业与公益组织，提供路线提示设计原则与邻里协同方案，欢迎共同发起小范围试点。</p>
+          <div class="card-meta"><span>支持：线下分享与培训</span></div>
+        </article>
+        <article class="card">
+          <h3>内容投稿</h3>
+          <p>欢迎分享真实的家庭照护经验与路线记忆小技巧，让更多家庭少走一点弯路，多一分安心。</p>
+          <div class="card-meta"><span>稿件审核：5 个工作日内</span></div>
+        </article>
+      </div>
+      <div class="cta-band" style="margin-top:2rem">
+        <div>
+          <h2>让回家，成为一件确定的事</h2>
+          <p>从今天的一次三秒练习开始，为家人建立清晰、稳定、可被他人理解的回家路线。</p>
+        </div>
+        <button class="btn btn-primary" id="openModal" type="button">提交咨询</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>大象3秒回家不迷路</h3>
+      <p>专注家庭防走失与回家路线指引，用清晰的信息设计，让老人与儿童每一次出门都有可辨认的归途。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#what">认识方案</a></li>
+        <li><a href="#steps">三秒法则</a></li>
+        <li><a href="#scene">应用场景</a></li>
+        <li><a href="#news">安全资讯</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>知识栏目</h3>
+      <ul>
+        <li><a href="#practice">四周训练计划</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">家庭咨询</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>安全提示</h3>
+      <ul>
+        <li>出行前检查联络卡完整性</li>
+        <li>每季度复核一次回家路线</li>
+        <li>低龄儿童不建议单独出行</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 大象3秒回家不迷路 · 家庭安全路线指引</span>
+    <span>关键词：大象3秒回家不迷路 · 防走失 · 回家路线 · 老人与儿童安全</span>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提交咨询</h3>
+    <p>填写您的需求，我们会围绕大象3秒回家不迷路的相关问题与您沟通。</p>
+    <input type="text" id="mName" placeholder="您的称呼" aria-label="您的称呼">
+    <input type="text" id="mContact" placeholder="联系方式（电话或邮箱）" aria-label="联系方式">
+    <textarea id="mMsg" rows="3" placeholder="想咨询的问题，例如：老人回家路线训练建议" aria-label="咨询内容"></textarea>
+    <div class="modal-actions">
+      <button class="btn-ghost2" id="modalClose" type="button">取消</button>
+      <button class="btn btn-primary" id="modalSubmit" type="button">提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"大象3秒回家不迷路",
+  "url":"https://www.daxiang3s-home.cn/",
+  " description":"面向独居老人与儿童的家庭安全路线指引方案，涵盖走失预防、记忆训练、路线标记与应急联络。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.daxiang3s-home.cn/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"大象3秒回家不迷路",
+  "description":"家庭防走失与回家路线指引品牌，帮助老人与儿童在三秒内完成路线识别。",
+  "url":"https://www.daxiang3s-home.cn/",
+  "areaServed":"CN",
+  "foundingDate":"2021"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastTimer;
+  function toast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg; t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  /* Mobile nav */
+  var toggle=document.getElementById('menuToggle'), navLinks=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent='☰';
+    }
+  });
+
+  /* Active nav on scroll */
+  var sections=document.querySelectorAll('section[id]');
+  var navAs=navLinks.querySelectorAll('a');
+  function markActive(){
+    var pos=window.scrollY+140, cur='';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s.id; });
+    navAs.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href')==='#'+cur);
+    });
+  }
+  window.addEventListener('scroll',markActive,{passive:true});
+  markActive();
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* Search */
+  var searchInput=document.getElementById('siteSearch'), searchBtn=document.getElementById('searchBtn'), hint=document.getElementById('searchHint');
+  function doSearch(){
+    var q=searchInput.value.trim();
+    if(!q){ hint.textContent='请输入关键词，例如：老人 路线、儿童 记忆点'; hint.classList.add('show'); return; }
+    var posts=document.querySelectorAll('#blogGrid .post');
+    var hit=0;
+    posts.forEach(function(p){
+      var txt=p.textContent.toLowerCase();
+      var ok=txt.indexOf(q.toLowerCase())>-1;
+      p.style.display=ok?'':'none';
+      if(ok) hit++;
+    });
+    document.getElementById('noResult').style.display=hit?'none':'block';
+    hint.textContent='已筛选出 '+hit+' 条与“'+q+'”相关的资讯';
+    hint.classList.add('show');
+    document.getElementById('news').scrollIntoView({behavior:'smooth'});
+  }
+  searchBtn.addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); doSearch(); } });
+
+  /* Like */
+  var likeBtn=document.getElementById('likeBtn'), likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('on');
+    likeBtn.setAttribute('aria-pressed',on?'true':'false');
+    var n=parseInt(likeCount.textContent,10);
+    likeCount.textContent=on?n+1:n-1;
+    toast(on?'感谢认可，已记录您的支持':'已取消支持');
+  });
+
+  /* Favorite */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.classList.toggle('saved');
+    favBtn.setAttribute('aria-pressed',on?'true':'false');
+    favBtn.textContent=on?'★ 已收藏':'☆ 收藏本页';
+    toast(on?'已加入收藏，可在浏览器书签中查看':'已取消收藏');
+  });
+
+  /* Copy link */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast('链接已复制到剪贴板'); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* Share */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var txt='大象3秒回家不迷路：家庭防走失与回家路线指引';
+    if(navigator.share){
+      navigator.share({title:txt,url:location.href}).catch(function(){});
+    }else{
+      toast('分享提示：可复制链接发送给家人朋友');
+    }
+  });
+
+  /* Report */
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    toast('反馈已提交，感谢您帮助改进页面内容');
+  });
+
+  /* Filter */
+  var chips=document.querySelectorAll('.chip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active'); chip.setAttribute('aria-selected','true');
+      var f=chip.dataset.filter, hit=0;
+      document.querySelectorAll('#blogGrid .post').forEach(function(p){
+        var ok = (f==='all') || (p.dataset.cat===f);
+        p.style.display=ok?'':'none';
+        if(ok) hit++;
+      });
+      document.getElementById('noResult').style.display=hit?'none':'block';
+      hint.classList.remove('show');
+      searchInput.value='';
+    });
+  });
+
+  /* Comments */
+  var tc=document.getElementById('toggleComment'), cl=document.getElementById('commentList');
+  tc.addEventListener('click',function(){
+    var show=cl.hidden;
+    cl.hidden=!show;
+    tc.setAttribute('aria-expanded',show?'true':'false');
+    tc.textContent=show?'💬 收起读者留言':'💬 展开读者留言';
+  });
+
+  /* Author modal / submit */
+  var mask=document.getElementById('modalMask');
+  function openModal(){ mask.classList.add('open'); document.getElementById('mName').focus(); }
+  function closeModal(){ mask.classList.remove('open'); }
+  document.getElementById('openModal').addEventListener('click',openModal);
+  document.getElementById('articleInfo').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){ if(e.target===mask) closeModal(); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') closeModal(); });
+  document.getElementById('modalSubmit').addEventListener('click',function(){
+    var name=document.getElementById('mName').value.trim();
+    var contact=document.getElementById('mContact').value.trim();
+    if(!name||!contact){ toast('请填写称呼与联系方式'); return; }
+    closeModal();
+    document.getElementById('mName').value='';
+    document.getElementById('mContact').value='';
+    document.getElementById('mMsg').value='';
+    toast('提交成功，我们会尽快与您联系');
+  });
+})();
+</script>
+</body>
+</html>
